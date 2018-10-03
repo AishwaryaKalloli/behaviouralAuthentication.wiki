@@ -23,3 +23,4 @@
   * _Latency_
   * _Interval_
 ![latency etc explained](https://www.researchgate.net/profile/Robert_Moskovitch/publication/221247068/figure/fig1/AS:305432447995904@1449832178066/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing.png)
+* **dataset** and reference, Carnegie Mellon University, [https://www.cs.cmu.edu/~keystroke/](https://www.cs.cmu.edu/~keystroke/)
