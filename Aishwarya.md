@@ -8,9 +8,9 @@
 * Also how to decide the hyper-parameters.
 
 ### 3Oct19
-[General information on Keystroke dynamics](http://www.biometric-solutions.com/keystroke-dynamics.html)
-[Timing features that can be considered](https://www.researchgate.net/figure/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing_fig1_221247068)
-*Paper for keystroke dynamics using deep learning.[Feature learning with deep neural networks for keystroke dynamics](http://www.diva-portal.org/smash/get/diva2:1172405/FULLTEXT01.pdf)
+* General information on Keystroke dynamics: [http://www.biometric-solutions.com/keystroke-dynamics.html](http://www.biometric-solutions.com/keystroke-dynamics.html)
+* Timing features that can be considered: [https://www.researchgate.net/figure/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing_fig1_221247068](https://www.researchgate.net/figure/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing_fig1_221247068)
+* Paper for keystroke dynamics using deep learning.[Feature learning with deep neural networks for keystroke dynamics paper](http://www.diva-portal.org/smash/get/diva2:1172405/FULLTEXT01.pdf)
 * Companies involved
   * TypingDNA
   * ID control
