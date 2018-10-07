@@ -24,3 +24,12 @@
   * _Interval_
 ![latency etc explained](https://www.researchgate.net/profile/Robert_Moskovitch/publication/221247068/figure/fig1/AS:305432447995904@1449832178066/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing.png)
 * **dataset** and reference, Carnegie Mellon University, [https://www.cs.cmu.edu/~keystroke/](https://www.cs.cmu.edu/~keystroke/)
+
+### 7Oct18
+* Learn on the go, like in typingDNA.
+* Places where it can be implemented, users don't want to type long phrases for small work or any work for that matter.
+* Paper: Carnegie Mellon University, [https://www.cs.cmu.edu/~maxion/pubs/KillourhyMaxion09.pdf] (https://www.cs.cmu.edu/~maxion/pubs/KillourhyMaxion09.pdf)
+* Github page with code in python: [https://github.com/njanakiev/keystroke-biometrics/blob/master/keystroke-biometrics.ipynb
+](https://github.com/njanakiev/keystroke-biometrics/blob/master/keystroke-biometrics.ipynb
+)
+* Dataset for keystroke(some competition): [https://sites.google.com/site/btas16kboc/home](https://sites.google.com/site/btas16kboc/home)
