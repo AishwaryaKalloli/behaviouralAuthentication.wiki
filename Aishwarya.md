@@ -1,4 +1,4 @@
-### 2Oct19 
+### 2Oct18
 [https://medium.com/personaldata-io/coursera-and-keystroke-biometrics-550762f2f61b](https://medium.com/personaldata-io/coursera-and-keystroke-biometrics-550762f2f61b)
 ()
 * Online platforms can use keystroke biometrics while conducting tests. Coursera.
@@ -7,7 +7,7 @@
 * Error pattern can also be used as one of the feature, don't know how to integrate though. 
 * Also how to decide the hyper-parameters.
 
-### 3Oct19
+### 3Oct18
 * General information on Keystroke dynamics: [http://www.biometric-solutions.com/keystroke-dynamics.html](http://www.biometric-solutions.com/keystroke-dynamics.html)
 * Timing features that can be considered: [https://www.researchgate.net/figure/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing_fig1_221247068](https://www.researchgate.net/figure/Keystroke-metrics-latency-interval-dwell-time-and-flight-time-Generally-typing_fig1_221247068)
 * Paper for keystroke dynamics using deep learning. [Feature learning with deep neural networks for keystroke dynamics paper](http://www.diva-portal.org/smash/get/diva2:1172405/FULLTEXT01.pdf)
