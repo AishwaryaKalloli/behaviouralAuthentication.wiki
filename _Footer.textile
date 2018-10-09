@@ -3,3 +3,5 @@ One time: verification(supervised-classification)
 Continue: identification(unsupervised)
 
 ***Dataset for SR:LibriSpeech 
+devclean
+40 different speakers
